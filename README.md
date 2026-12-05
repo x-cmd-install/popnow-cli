@@ -47,12 +47,12 @@ Total: **12,045** lines of code across **84** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 2 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 2 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 1 | 2 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 1 | 2 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 1 | 2 | 0 | 0 | 0 | 13 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-06 | 1 | 2 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-06 | 1 | 2 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-08 | 1 | 2 | 0 | 0 | 0 | 12 |
+| 360d | 2025-12-10 | 1 | 2 | 0 | 0 | 0 | 12 |
+| last720d | 2024-12-15 | 1 | 2 | 0 | 0 | 0 | 13 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for popnow-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:09:27Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:21:27Z._
